@@ -16,7 +16,7 @@ public class Main {
         OrderingSystem orders = new OrderingSystem(bus);
         Band band = new Band(bus);
 
-        orders.placeOrder(5, 123, List.of("Soda", "Hotdog"));
+        orders.placeOrder(5, 123, List.of("Cerveza", "Hamburguesa"));
         //band.play("Los Seguidores de Dijkstra", "El Algoritmo del Amor", 180);
         band.play("DragonForce", "Through the Fire and Flames", 442);
     }

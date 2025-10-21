@@ -19,7 +19,7 @@ public class LEDPanel implements EventSubscriber {
         switch (event) {
             case ServedDrinkEvent e -> sb
                     .append("¡Nueva bebida servida en mesa ")
-                    .append(e.getDrinkType())
+                    .append(e.getTableID())
                     .append("!");
             case PreparedFoodEvent e -> sb
                     .append("¡Comida lista: ")

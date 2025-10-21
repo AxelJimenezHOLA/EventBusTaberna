@@ -12,7 +12,7 @@ public class SoundSystem implements EventSubscriber {
     public void processEvent(Event event) {
         if (event instanceof BandPlayingEvent e) {
             System.out.printf(
-                    "[ 🔊 Sistema de sonido - %s] Ajustando ecualizador para: [%s]%n",
+                    "[ 🔊 Sistema de sonido - %s] Ecualizando para: [%s]%n",
                     e.getFormattedDateTime(),
                     e.getSongName()
             );
